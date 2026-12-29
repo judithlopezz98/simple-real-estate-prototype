@@ -97,7 +97,7 @@ es: {
   consultTitle:"¿Tienes una vivienda para reformar o buscas invertir?",
   consultText:"Agenda una reunión en Pla del Molí nº 22 (Cabrera de Mar) o escríbenos a hola@simplebcn.com.",
   requestMeeting:"Solicitar reunión",
-  operation:"Operación", zone:"Zona", furnishing:"Equipamiento", typeLabel:"Tipología",
+  operation:"Operación", zone:"Zona", furnishing:"Equipamiento", stateLabel:"Estado", allZones:"Todas", typeLabel:"Tipología",
   maxPrice:"Precio máximo", bedroomsFilter:"Habitaciones", fullName:"Nombre completo",
   email:"Correo electrónico", emailOrPhone:"Email o teléfono", mode:"Modalidad",
   rentAndSale:"Alquiler y Venta", any:"Indiferente", furnished:"Amueblado",
@@ -202,7 +202,7 @@ en: {
   consultTitle:"Have a home to renovate, or looking to invest?",
   consultText:"Book a meeting at Pla del Molí nº 22 (Cabrera de Mar) or write to hola@simplebcn.com.",
   requestMeeting:"Request a meeting",
-  operation:"Operation", zone:"Area", furnishing:"Furnishing", typeLabel:"Property type",
+  operation:"Operation", zone:"Area", furnishing:"Furnishing", stateLabel:"State", allZones:"All", typeLabel:"Property type",
   maxPrice:"Maximum price", bedroomsFilter:"Bedrooms", fullName:"Full name",
   email:"Email address", emailOrPhone:"Email or phone", mode:"Viewing type",
   rentAndSale:"Rent and Sale", any:"No preference", furnished:"Furnished",
@@ -425,8 +425,8 @@ function viewHome(){
       <div class="field"><label for="hs-op">${t('operation')}</label>
         <select id="hs-op"><option value="">${t('rentAndSale')}</option><option value="alquiler">${t('rent')}</option><option value="venta">${t('sale')}</option></select></div>
       <div class="field"><label for="hs-zone">${t('zone')}</label>
-        <select id="hs-zone"><option value="">${t('zoneAllHome')}</option><option value="maresme">Maresme</option><option value="barcelona">Barcelona</option></select></div>
-      <div class="field"><label for="hs-equip">${t('furnishing')}</label>
+        <select id="hs-zone"><option value="" id="hs-zone-all">${t('zoneAllHome')}</option><option value="maresme">Maresme</option><option value="barcelona">Barcelona</option></select></div>
+      <div class="field"><label for="hs-equip"><span class="lbl-wide">${t('furnishing')}</span><span class="lbl-narrow">${t('stateLabel')}</span></label>
         <select id="hs-equip"><option value="">${t('any')}</option><option value="amueblado">${t('furnished')}</option><option value="sin-amueblar">${t('unfurnished')}</option><option value="listo">${t('ready')}</option></select></div>
       <button class="btn btn-dark" type="submit">${ICONS.search} ${t('searchBtn')}</button>
     </form>
@@ -508,6 +508,11 @@ function viewHome(){
     </div>
   </div></section>`;
 
+
+  const zoneAll = document.getElementById("hs-zone-all");
+  const syncZoneLabel = ()=>{ zoneAll.textContent = window.innerWidth <= 820 ? t('allZones') : t('zoneAllHome'); };
+  syncZoneLabel();
+  window.addEventListener("resize", syncZoneLabel);
   document.getElementById("heroSearch").addEventListener("submit", e=>{
     e.preventDefault();
     const q = new URLSearchParams();
