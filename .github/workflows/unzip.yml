@@ -1,0 +1,36 @@
+name: Actualizar prototipo
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sustituir raiz y autoborrarse
+        run: |
+          set -e
+          if [ ! -f simple-real-estate.zip ]; then echo "Sin zip"; exit 0; fi
+          mkdir -p /tmp/extract
+          unzip -q -o simple-real-estate.zip -d /tmp/extract
+          rm -rf /tmp/extract/__MACOSX
+          src=/tmp/extract
+          if [ ! -f /tmp/extract/index.html ]; then
+            count=$(find /tmp/extract -mindepth 1 -maxdepth 1 | wc -l)
+            if [ "$count" -eq 1 ]; then
+              only=$(find /tmp/extract -mindepth 1 -maxdepth 1)
+              if [ -d "$only" ] && [ -f "$only/index.html" ]; then src="$only"; fi
+            fi
+          fi
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name simple-real-estate.zip ! -name .github -exec rm -rf {} +
+          cp -a "$src"/. .
+          rm -f simple-real-estate.zip
+          rm -rf .github
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Match home search to the original design" || exit 0
+          git push
