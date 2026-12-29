@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simple BCN - Viviendas y arquitectura en el Maresme y Barcelona</title>
+<meta name="description" content="Prototipo interactivo de Simple Real Estate: viviendas seleccionadas, arquitectura y reformas en Cabrera de Mar, el Maresme y Barcelona.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <a class="logo" href="#/" aria-label="Simple BCN, inicio">simple<span>.</span></a>
+  <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+    <a href="#/viviendas" data-nav="viviendas">Viviendas</a>
+    <a href="#/arquitectura" data-nav="arquitectura">Arquitectura</a>
+    <a href="#/servicios" data-nav="servicios">Servicios</a>
+    <a href="#/estudio" data-nav="estudio">Estudio</a>
+  </nav>
+  <div class="header-actions">
+    <div class="lang" role="group" aria-label="Idioma">
+      <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-dark btn-contact" href="#/contacto">Contactar</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo" href="#/" aria-label="Simple BCN, inicio">simple<span>.</span></a>
+      <p>Inmobiliaria y estudio de arquitectura fundado en 2016 en Cabrera de Mar. Especialistas en el Maresme y Barcelona.</p>
+    </div>
+    <div>
+      <h2 class="eyebrow">Oficina</h2>
+      <p><strong>Pla del Molí nº 22, 08349</strong><br>Cabrera de Mar, Barcelona</p>
+      <p>677 988 152 · <a href="mailto:hola@simplebcn.com">hola@simplebcn.com</a></p>
+    </div>
+    <div>
+      <h2 class="eyebrow">Síguenos</h2>
+      <p>Instagram: @simple.bcn<br>Twitter: @SimpleBarcelona<br>Facebook: /inmobiliaria</p>
+    </div>
+  </div>
+  <div class="wrap footer-note">Prototipo de diseño. Las viviendas, precios y datos de contacto son de ejemplo y los formularios no recogen datos.</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
