@@ -11,6 +11,8 @@ A Maresme and Barcelona real estate studio with an in-house architect: selected 
 - **Property detail**: Casa Mediterránea in Cabrera de Mar (and a detail page for every home) with photo gallery, specs, architect note, features and a private visit form.
 - **Architecture and renovations**: studio hero, two transformation cases with before/after comparison and the four-step methodology from purchase to keys in hand.
 
+Full Spanish and English versions with the ES/EN switch in the header; the chosen language is remembered.
+
 Forms are demo only and collect no data. Properties, prices and contact details are examples from the design concept.
 
 ## Design
@@ -26,3 +28,7 @@ python3 -m http.server 8000
 ```
 
 Built with plain HTML, CSS and JavaScript. No build step, ready for GitHub Pages.
+
+## Photo credits
+
+Photography from Unsplash (free to use under the Unsplash License), selected in a Mediterranean real-estate style to replace low-resolution crops from the design screens.

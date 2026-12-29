@@ -12,21 +12,21 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<a class="skip" href="#main">Saltar al contenido</a>
+<a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
 <header class="site-header">
-  <a class="logo" href="#/" aria-label="Simple BCN, inicio">simple<span>.</span></a>
-  <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
-    <a href="#/viviendas" data-nav="viviendas">Viviendas</a>
-    <a href="#/arquitectura" data-nav="arquitectura">Arquitectura</a>
-    <a href="#/servicios" data-nav="servicios">Servicios</a>
-    <a href="#/estudio" data-nav="estudio">Estudio</a>
+  <a class="logo" href="#/" aria-label="Simple BCN, inicio" data-i18n-aria="logoAria">simple<span>.</span></a>
+  <nav class="main-nav" id="mainNav" aria-label="Navegación principal" data-i18n-aria="navAria">
+    <a href="#/viviendas" data-nav="viviendas" data-i18n="navHomes">Viviendas</a>
+    <a href="#/arquitectura" data-nav="arquitectura" data-i18n="navArch">Arquitectura</a>
+    <a href="#/servicios" data-nav="servicios" data-i18n="navServices">Servicios</a>
+    <a href="#/estudio" data-nav="estudio" data-i18n="navStudio">Estudio</a>
   </nav>
   <div class="header-actions">
-    <div class="lang" role="group" aria-label="Idioma">
+    <div class="lang" role="group" aria-label="Idioma" data-i18n-aria="langAria">
       <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
       <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
     </div>
-    <a class="btn btn-dark btn-contact" href="#/contacto">Contactar</a>
+    <a class="btn btn-dark btn-contact" href="#/contacto" data-i18n="contact">Contactar</a>
     <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
@@ -38,20 +38,20 @@
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
-      <a class="logo" href="#/" aria-label="Simple BCN, inicio">simple<span>.</span></a>
-      <p>Inmobiliaria y estudio de arquitectura fundado en 2016 en Cabrera de Mar. Especialistas en el Maresme y Barcelona.</p>
+      <a class="logo" href="#/" aria-label="Simple BCN, inicio" data-i18n-aria="logoAria">simple<span>.</span></a>
+      <p data-i18n="footerDesc">Inmobiliaria y estudio de arquitectura fundado en 2016 en Cabrera de Mar. Especialistas en el Maresme y Barcelona.</p>
     </div>
     <div>
-      <h2 class="eyebrow">Oficina</h2>
+      <h2 class="eyebrow" data-i18n="office">Oficina</h2>
       <p><strong>Pla del Molí nº 22, 08349</strong><br>Cabrera de Mar, Barcelona</p>
       <p>677 988 152 · <a href="mailto:hola@simplebcn.com">hola@simplebcn.com</a></p>
     </div>
     <div>
-      <h2 class="eyebrow">Síguenos</h2>
+      <h2 class="eyebrow" data-i18n="follow">Síguenos</h2>
       <p>Instagram: @simple.bcn<br>Twitter: @SimpleBarcelona<br>Facebook: /inmobiliaria</p>
     </div>
   </div>
-  <div class="wrap footer-note">Prototipo de diseño. Las viviendas, precios y datos de contacto son de ejemplo y los formularios no recogen datos.</div>
+  <div class="wrap footer-note" data-i18n="footerNote">Prototipo de diseño. Las viviendas, precios y datos de contacto son de ejemplo y los formularios no recogen datos.</div>
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
