@@ -56,10 +56,14 @@ es: {
   ctaEyebrow:"Encargo directo", ctaTitle:"¿Buscas algo específico en el Maresme o Barcelona?",
   ctaText:"Envíanos tus criterios a hola@simplebcn.com o llámanos al 677 988 152 y encontramos la vivienda ideal por ti.",
   emptyTitle:"Sin resultados con estos filtros",
-  emptyText:"Prueba a ampliar la zona o el precio, o cuéntanos qué buscas y lo encontramos por ti.",
+  emptyText:"Prueba a cambiar la operación, la zona o el equipamiento, o cuéntanos qué buscas y lo encontramos por ti.",
   countOne:"1 vivienda disponible", countMany:"{n} viviendas disponibles",
   backToCatalog:"Volver al catálogo", galleryAria:"Galería de fotos",
   photoAria:"Ver foto {n} de {name}",
+  thumbAria:"Ver foto {n} de {total} de {name}",
+  prevPhoto:"Foto anterior", nextPhoto:"Foto siguiente",
+  photoCounter:"Foto {n} de {total}",
+  galleryHint:"Usa las flechas, las miniaturas o las teclas de flecha para ver las fotos",
   areaLabel:"Superficie", bedrooms:"Dormitorios", bathrooms:"Baños",
   bedsUnit:"{n} hab.", bathsUnit:"{n} baños", plotLabel:"Parcela",
   archNote:"Nota del arquitecto · Simple BCN",
@@ -161,10 +165,14 @@ en: {
   ctaEyebrow:"Direct brief", ctaTitle:"Looking for something specific in the Maresme or Barcelona?",
   ctaText:"Send your criteria to hola@simplebcn.com or call us on 677 988 152 and we will find the ideal home for you.",
   emptyTitle:"No results with these filters",
-  emptyText:"Try widening the area or the price, or tell us what you are looking for and we will find it for you.",
+  emptyText:"Try changing the operation, area or furnishing, or tell us what you are looking for and we will find it for you.",
   countOne:"1 home available", countMany:"{n} homes available",
   backToCatalog:"Back to the catalogue", galleryAria:"Photo gallery",
   photoAria:"View photo {n} of {name}",
+  thumbAria:"View photo {n} of {total} of {name}",
+  prevPhoto:"Previous photo", nextPhoto:"Next photo",
+  photoCounter:"Photo {n} of {total}",
+  galleryHint:"Use the arrows, the thumbnails or the arrow keys to browse the photos",
   areaLabel:"Floor area", bedrooms:"Bedrooms", bathrooms:"Bathrooms",
   bedsUnit:"{n} beds", bathsUnit:"{n} baths", plotLabel:"Plot",
   archNote:"Architect's note · Simple BCN",
@@ -289,7 +297,7 @@ const PROPERTIES = [
           "Se entrega completamente amueblada con piezas de roble natural, textiles de lino y cocina equipada, lista para instalarse desde el primer día. También ofrecemos opción sin amueblar para estancias de larga duración."],
     note:"En la reforma de 2024 abrimos la zona de día en un único volumen continuo hacia el porche, incorporando carpintería mínima de aluminio térmico, pavimento continuo de microcemento y aerotermia de alta eficiencia.",
     features:["Piscina salina y jardín consolidado","Orientación sur con luz todo el día","Climatización por aerotermia","Garaje privado para 2 vehículos"],
-    gallery:["assets/detail-main-v2.jpg","assets/detail-1-v2.jpg","assets/detail-2-v2.jpg","assets/detail-3-v2.jpg"] },
+    gallery:["assets/detail-main-v2.jpg","assets/detail-1-v2.jpg","assets/detail-2-v2.jpg","assets/detail-3-v2.jpg","assets/gallery-23.jpg","assets/gallery-02.jpg","assets/gallery-32.jpg","assets/gallery-09.jpg","assets/gallery-30.jpg","assets/gallery-04.jpg"] },
   { id:"loft-eixample", name:"Loft con Volta en l'Eixample", detailName:"Loft con Volta en l'Eixample",
     op:"alquiler", badge:"Alquiler · Sin amueblar", zone:"Barcelona", area:"barcelona", price:1850, priceLabel:"1.850 €/mes",
     m2:115, beds:2, baths:2, plot:"-", type:"loft", typeLabel:"Loft", equip:"sin-amueblar",
@@ -300,7 +308,7 @@ const PROPERTIES = [
           "Se alquila sin amueblar para que lo decores a tu gusto, con cocina equipada y dos baños completos."],
     note:"Recuperamos la volta original retirando el falso techo y dejamos la estructura vista: el espacio ganó altura, luz y carácter sin tocar la distribución.",
     features:["Volta catalana original","Techos de 3,4 m","Doble orientación","Cocina equipada"],
-    gallery:["assets/loft-eixample-v2.jpg","assets/piso-gracia-v2.jpg","assets/caso-02-v2.jpg"] },
+    gallery:["assets/loft-eixample-v2.jpg","assets/gallery-46.jpg","assets/gallery-08.jpg","assets/gallery-18.jpg","assets/gallery-22.jpg","assets/gallery-34.jpg","assets/gallery-29.jpg","assets/gallery-19.jpg","assets/gallery-45.jpg","assets/gallery-20.jpg"] },
   { id:"villa-alella", name:"Villa Minimalista en Alella", detailName:"Villa Minimalista en Alella",
     op:"venta", badge:"Venta · Reforma de autor", zone:"Alella", area:"maresme", price:1280000, priceLabel:"1.280.000 €",
     m2:360, beds:5, baths:4, plot:"1.450 m²", type:"villa", typeLabel:"Villa", equip:"reforma",
@@ -311,7 +319,7 @@ const PROPERTIES = [
           "Reforma de autor dirigida por nuestro estudio: redistribución completa, eficiencia energética A y materiales nobles en cada estancia."],
     note:"La casa se abre al paisaje con una terraza en voladizo sobre la ladera. Cada estancia principal mira al mar, incluso la cocina.",
     features:["Vistas abiertas al mar","Certificado energético A","Piscina y jardín mediterráneo","Domótica integral"],
-    gallery:["assets/villa-alella-v2.jpg","assets/hero-v2.jpg","assets/villa-sant-vicenc-v2.jpg"] },
+    gallery:["assets/villa-alella-v2.jpg","assets/gallery-01.jpg","assets/gallery-24.jpg","assets/gallery-37.jpg","assets/gallery-05.jpg","assets/gallery-14.jpg","assets/gallery-12.jpg","assets/gallery-10.jpg","assets/gallery-44.jpg","assets/gallery-33.jpg"] },
   { id:"atico-mataro", name:"Ático con Terraza en Mataró", detailName:"Ático con Terraza en Mataró",
     op:"venta", badge:"Venta · Listo para entrar", zone:"Mataró", area:"maresme", price:540000, priceLabel:"540.000 €",
     m2:145, beds:3, baths:2, plot:"Terraza 60 m²", type:"atico", typeLabel:"Ático", equip:"listo",
@@ -322,7 +330,7 @@ const PROPERTIES = [
           "Listo para entrar: cocina nueva, baños renovados y carpinterías con rotura de puente térmico."],
     note:"Derribamos el tabique entre salón y terraza y unificamos el pavimento. La vivienda se vive como un único espacio mirando al mar.",
     features:["Terraza de 60 m²","Primera línea de mar","Pérgola de madera","Plaza de aparcamiento"],
-    gallery:["assets/atico-mataro-v2.jpg","assets/detail-3-v2.jpg","assets/casa-mediterranea-v2.jpg"] },
+    gallery:["assets/atico-mataro-v2.jpg","assets/gallery-21.jpg","assets/gallery-11.jpg","assets/gallery-15.jpg","assets/gallery-47.jpg","assets/gallery-39.jpg","assets/gallery-36.jpg","assets/gallery-31.jpg","assets/detail-3-v2.jpg","assets/gallery-16.jpg"] },
   { id:"villa-sant-vicenc", name:"Villa en Sant Vicenç de Montalt", detailName:"Villa en Sant Vicenç de Montalt",
     op:"venta", badge:"Venta · Exclusiva", zone:"Sant Vicenç de Montalt", area:"maresme", price:1490000, priceLabel:"1.490.000 €",
     m2:410, beds:5, baths:5, plot:"1.900 m²", type:"villa", typeLabel:"Villa", equip:"exclusiva",
@@ -333,7 +341,7 @@ const PROPERTIES = [
           "Cinco dormitorios en suite, gimnasio, bodega y una zona de día que se abre por completo al porche y a la piscina."],
     note:"Una casa pensada para el verano: sombra de pinos, brisa del mar y todos los espacios de día conectados con el exterior.",
     features:["Piscina desbordante","Casa de invitados","Jardín de 1.900 m²","Gimnasio y bodega"],
-    gallery:["assets/villa-sant-vicenc-v2.jpg","assets/hero-v2.jpg","assets/villa-alella-v2.jpg"] },
+    gallery:["assets/villa-sant-vicenc-v2.jpg","assets/hero-v2.jpg","assets/gallery-28.jpg","assets/gallery-25.jpg","assets/gallery-43.jpg","assets/gallery-06.jpg","assets/gallery-27.jpg","assets/gallery-00.jpg","assets/gallery-33.jpg","assets/gallery-04.jpg"] },
   { id:"piso-gracia", name:"Piso Modernista en Vila de Gràcia", detailName:"Piso Modernista en Vila de Gràcia",
     op:"alquiler", badge:"Alquiler · Amueblado", zone:"Barcelona", area:"barcelona", price:1950, priceLabel:"1.950 €/mes",
     m2:98, beds:2, baths:1, plot:"-", type:"piso", typeLabel:"Piso", equip:"amueblado",
@@ -344,7 +352,7 @@ const PROPERTIES = [
           "Ideal para parejas o profesionales que buscan el carácter de Gràcia con la comodidad de entrar a vivir."],
     note:"Restauramos el suelo hidráulico pieza a pieza y actualizamos cocina y baño sin perder el alma modernista del piso.",
     features:["Suelo hidráulico original","Amueblado con piezas de autor","Balcones a la calle","Aire acondicionado"],
-    gallery:["assets/piso-gracia-v2.jpg","assets/loft-eixample-v2.jpg","assets/detail-2-v2.jpg"] }
+    gallery:["assets/piso-gracia-v2.jpg","assets/gallery-13.jpg","assets/gallery-20.jpg","assets/gallery-45.jpg","assets/gallery-16.jpg","assets/gallery-34.jpg","assets/gallery-31.jpg","assets/gallery-14.jpg","assets/gallery-39.jpg","assets/detail-2-v2.jpg"] }
 ];
 
 const ICONS = {
@@ -360,7 +368,9 @@ const ICONS = {
   pin:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>',
   pool:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 17c2.5 0 2.5 2 5 2s2.5-2 5-2 2.5 2 5 2 2.5-2 5-2M2 21c2.5 0 2.5 2 5 2s2.5-2 5-2 2.5 2 5 2 2.5-2 5-2M7 15V5a2 2 0 0 1 4 0M14 15V5a2 2 0 0 1 4 0M7 9h11"/></svg>',
   car:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16 5.6 9.5A2 2 0 0 1 7.5 8h9a2 2 0 0 1 1.9 1.5L20 16M4 16h16M4 16v3M20 16v3M7.5 13h.01M16.5 13h.01"/></svg>',
-  leaf:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15zM5 19c3-6 7-10 11-12"/></svg>'
+  leaf:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15zM5 19c3-6 7-10 11-12"/></svg>',
+  chevPrev:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg>',
+  chevNext:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5 7 7-7 7"/></svg>'
 };
 const FEATURE_ICONS = [ICONS.pool, ICONS.sun, ICONS.leaf, ICONS.car];
 
@@ -534,9 +544,20 @@ function viewHome(){
 }
 
 /* ---------- CATALOG ---------- */
-const FILTERS = { op:"", area:"", zone:"", type:"", equip:"", price:"", beds:"" };
+/* The catalogue search is deliberately the same bar as the home hero
+   and Judith's design: Operation, Area and Furnishing only, with the
+   dark green Search homes button. No extra filter fields. */
+const FILTERS = { op:"", area:"", equip:"" };
 function viewCatalog(params){
-  Object.keys(FILTERS).forEach(k=>{ FILTERS[k] = params.get(k) || ""; });
+  FILTERS.op = params.get("op") || "";
+  FILTERS.area = params.get("area") || "";
+  FILTERS.equip = params.get("equip") || "";
+  /* Older catalogue links could carry a specific zone. Map it to the
+     same Area field used by the home search instead of adding a field. */
+  if(!FILTERS.area && params.get("zone")){
+    const match = PROPERTIES.find(p=>p.zone===params.get("zone"));
+    if(match) FILTERS.area = match.area;
+  }
   main.innerHTML = `
   <div class="wrap">
     <div class="page-head">
@@ -547,30 +568,14 @@ function viewCatalog(params){
         <p class="count" id="resultCount" aria-live="polite"></p>
       </div>
     </div>
-    <form class="filters" id="filters" aria-label="${t('filtersAria')}">
+    <form class="search-bar catalog-search" id="filters" aria-label="${t('filtersAria')}">
       <div class="field"><label for="f-op">${t('operation')}</label>
         <select id="f-op"><option value="">${t('rentAndSale')}</option><option value="alquiler">${t('rent')}</option><option value="venta">${t('sale')}</option></select></div>
       <div class="field"><label for="f-zone">${t('zone')}</label>
-        <select id="f-zone"><option value="">${t('zoneAllCat')}</option>
-          <option value="Cabrera de Mar">Cabrera de Mar</option><option value="Alella">Alella</option>
-          <option value="Mataró">Mataró</option><option value="Sant Vicenç de Montalt">Sant Vicenç de Montalt</option>
-          <option value="Barcelona">Barcelona</option></select></div>
-      <div class="field"><label for="f-type">${t('typeLabel')}</label>
-        <select id="f-type"><option value="">${t('allTypes')}</option><option value="casa">${t('house')}</option><option value="villa">${t('villa')}</option>
-          <option value="piso">${t('flat')}</option><option value="loft">${t('loft')}</option><option value="atico">${t('penthouse')}</option></select></div>
-      <div class="field"><label for="f-equip">${t('furnishing')}</label>
-        <select id="f-equip"><option value="">${t('any')}</option><option value="amueblado">${t('furnished')}</option>
-          <option value="sin-amueblar">${t('unfurnished')}</option><option value="listo">${t('ready')}</option>
-          <option value="reforma">${t('designerReno')}</option><option value="exclusiva">${t('exclusive')}</option></select></div>
-      <div class="field"><label for="f-price">${t('maxPrice')}</label>
-        <select id="f-price"><option value="">${t('noLimit')}</option>
-          <option value="2000">${t('rentUpTo2000')}</option><option value="2500">${t('rentUpTo2500')}</option>
-          <option value="600000">${t('saleUpTo600')}</option><option value="1300000">${t('saleUpTo1300')}</option>
-          <option value="1500000">${t('saleUpTo1500')}</option></select></div>
-      <div class="field"><label for="f-beds">${t('bedroomsFilter')}</label>
-        <select id="f-beds"><option value="">${t('any')}</option><option value="2">${t('orMore',{n:2})}</option>
-          <option value="3">${t('orMore',{n:3})}</option><option value="4">${t('orMore',{n:4})}</option><option value="5">${t('orMore',{n:5})}</option></select></div>
-      <div class="clear-cell"><button class="btn btn-light" type="button" id="clearFilters">${ICONS.reset} ${t('clearFilters')}</button></div>
+        <select id="f-zone"><option value="" id="f-zone-all">${t('zoneAllHome')}</option><option value="maresme">Maresme</option><option value="barcelona">Barcelona</option></select></div>
+      <div class="field"><label for="f-equip"><span class="lbl-wide">${t('furnishing')}</span><span class="lbl-narrow">${t('stateLabel')}</span></label>
+        <select id="f-equip"><option value="">${t('any')}</option><option value="amueblado">${t('furnished')}</option><option value="sin-amueblar">${t('unfurnished')}</option><option value="listo">${t('ready')}</option></select></div>
+      <button class="btn btn-dark" type="submit">${ICONS.search} ${t('searchBtn')}</button>
     </form>
     <div class="cards" id="catalogCards"></div>
     <div class="cta-panel">
@@ -582,22 +587,19 @@ function viewCatalog(params){
     <div style="height:70px"></div>
   </div>`;
 
-  const els = { op:"f-op", zone:"f-zone", type:"f-type", equip:"f-equip", price:"f-price", beds:"f-beds" };
+  const els = { op:"f-op", area:"f-zone", equip:"f-equip" };
   Object.entries(els).forEach(([k,id])=>{ document.getElementById(id).value = FILTERS[k] || ""; });
-  if(FILTERS.area && !FILTERS.zone){
-    /* area from home search: keep as hidden constraint until user picks a zone */
-  }
+  const zoneAll = document.getElementById("f-zone-all");
+  const syncZoneLabel = ()=>{ zoneAll.textContent = window.innerWidth <= 820 ? t('allZones') : t('zoneAllHome'); };
+  syncZoneLabel();
+  window.addEventListener("resize", syncZoneLabel);
+
   function apply(){
     Object.entries(els).forEach(([k,id])=>{ FILTERS[k] = document.getElementById(id).value; });
-    if(FILTERS.zone) FILTERS.area = "";
     const list = PROPERTIES.filter(p=>{
       if(FILTERS.op && p.op!==FILTERS.op) return false;
       if(FILTERS.area && p.area!==FILTERS.area) return false;
-      if(FILTERS.zone && p.zone!==FILTERS.zone) return false;
-      if(FILTERS.type && p.type!==FILTERS.type) return false;
       if(FILTERS.equip && p.equip!==FILTERS.equip) return false;
-      if(FILTERS.price && p.price > Number(FILTERS.price)) return false;
-      if(FILTERS.beds && p.beds < Number(FILTERS.beds)) return false;
       return true;
     });
     document.getElementById("resultCount").textContent =
@@ -614,15 +616,35 @@ function viewCatalog(params){
     Object.keys(FILTERS).forEach(k=>FILTERS[k]="");
     Object.values(els).forEach(id=>document.getElementById(id).value="");
     apply();
+    updateCatalogueHash();
+  }
+  function updateCatalogueHash(){
+    const q = new URLSearchParams();
+    if(FILTERS.op) q.set("op",FILTERS.op);
+    if(FILTERS.area) q.set("area",FILTERS.area);
+    if(FILTERS.equip) q.set("equip",FILTERS.equip);
+    const hash = "#/viviendas" + (q.toString() ? "?" + q.toString() : "");
+    try {
+      history.replaceState(null, "", location.pathname + location.search + hash);
+    } catch(e) {}
   }
   Object.values(els).forEach(id=>document.getElementById(id).addEventListener("change", apply));
-  document.getElementById("clearFilters").addEventListener("click", clearAll);
+  document.getElementById("filters").addEventListener("submit", e=>{
+    e.preventDefault();
+    apply();
+    updateCatalogueHash();
+  });
   apply();
 }
 
 /* ---------- DETAIL ---------- */
+/* Keeps the gallery position when the language switch rerenders the
+   same property, so the photo being viewed does not jump back. */
+const galleryState = { id:null, index:0 };
 function viewDetail(id){
   const p = loc(PROPERTIES.find(x=>x.id===id) || PROPERTIES[0]);
+  if(galleryState.id !== p.id){ galleryState.id = p.id; galleryState.index = 0; }
+  const startIndex = Math.min(galleryState.index, p.gallery.length - 1);
   const priceLabel = p.op==="alquiler" ? t("monthlyRent") : t("salePrice");
   main.innerHTML = `
   <div class="wrap">
@@ -635,10 +657,19 @@ function viewDetail(id){
       </div>
       <div class="detail-price"><p class="eyebrow">${priceLabel}</p><strong>${esc(p.priceLabel)}</strong></div>
     </div>
-    <div class="gallery">
-      <div class="gallery-main"><img id="galleryMain" src="${p.gallery[0]}" alt="${esc(p.detailName)}"></div>
+    <div class="gallery" id="gallery">
+      <div class="gallery-main" tabindex="0" role="region" aria-roledescription="carousel"
+           aria-label="${t('galleryAria')}: ${esc(p.detailName)}" aria-describedby="galleryHint">
+        <img id="galleryMain" src="${p.gallery[startIndex]}"
+             alt="${esc(t('photoCounter',{n:startIndex+1,total:p.gallery.length}))} · ${esc(p.detailName)}">
+        <button type="button" class="gallery-arrow gallery-prev" id="galleryPrev" aria-label="${t('prevPhoto')}">${ICONS.chevPrev}</button>
+        <button type="button" class="gallery-arrow gallery-next" id="galleryNext" aria-label="${t('nextPhoto')}">${ICONS.chevNext}</button>
+        <span class="gallery-counter" id="galleryCounter" aria-hidden="true">${startIndex+1} / ${p.gallery.length}</span>
+        <span class="sr-only" id="galleryStatus" aria-live="polite"></span>
+        <span class="sr-only" id="galleryHint">${t('galleryHint')}</span>
+      </div>
       <div class="gallery-thumbs" role="group" aria-label="${t('galleryAria')}">
-        ${p.gallery.slice(1).map((g,i)=>`<button type="button" class="thumb" data-src="${g}" aria-pressed="false" aria-label="${esc(t('photoAria',{n:i+2,name:p.detailName}))}"><img src="${g}" alt="" loading="lazy"></button>`).join("")}
+        ${p.gallery.map((g,i)=>`<button type="button" class="thumb${i===startIndex ? " is-active" : ""}" data-src="${g}" data-index="${i}" tabindex="${i===startIndex ? 0 : -1}" aria-pressed="${i===startIndex}" aria-label="${esc(t('thumbAria',{n:i+1,total:p.gallery.length,name:p.detailName}))}"><img src="${g}" alt="" loading="lazy"></button>`).join("")}
       </div>
     </div>
     <div class="detail-grid">
@@ -680,16 +711,64 @@ function viewDetail(id){
       </aside>
     </div>
   </div>`;
+  const galleryEl = document.getElementById("gallery");
   const mainImg = document.getElementById("galleryMain");
-  const firstSrc = p.gallery[0];
-  main.querySelectorAll(".thumb").forEach(t=>{
-    t.addEventListener("click", ()=>{
-      const wasActive = t.getAttribute("aria-pressed")==="true";
-      main.querySelectorAll(".thumb").forEach(x=>x.setAttribute("aria-pressed","false"));
-      if(wasActive){ mainImg.src = firstSrc; }
-      else { t.setAttribute("aria-pressed","true"); mainImg.src = t.dataset.src; }
+  const counter = document.getElementById("galleryCounter");
+  const status = document.getElementById("galleryStatus");
+  const thumbs = [...main.querySelectorAll(".thumb")];
+  const total = p.gallery.length;
+  let current = startIndex;
+  function showPhoto(index, scrollThumb){
+    current = ((index % total) + total) % total;
+    galleryState.index = current;
+    mainImg.src = p.gallery[current];
+    mainImg.alt = t("photoCounter",{n:current+1,total}) + " · " + p.detailName;
+    counter.textContent = (current+1) + " / " + total;
+    status.textContent = t("photoCounter",{n:current+1,total});
+    thumbs.forEach((thumb,i)=>{
+      const active = i === current;
+      thumb.setAttribute("aria-pressed", String(active));
+      thumb.classList.toggle("is-active", active);
+      thumb.tabIndex = active ? 0 : -1;
+      if(active && scrollThumb){
+        thumb.scrollIntoView({block:"nearest", inline:"nearest",
+          behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+      }
     });
+    /* Preload neighbours so the arrows feel instant. */
+    [current-1, current+1].forEach(i=>{
+      const img = new Image();
+      img.src = p.gallery[((i % total) + total) % total];
+    });
+  }
+  document.getElementById("galleryPrev").addEventListener("click", ()=>showPhoto(current-1, true));
+  document.getElementById("galleryNext").addEventListener("click", ()=>showPhoto(current+1, true));
+  thumbs.forEach(thumb=>{
+    thumb.addEventListener("click", ()=>showPhoto(Number(thumb.dataset.index), false));
   });
+  galleryEl.addEventListener("keydown", e=>{
+    const fromThumb = e.target.classList && e.target.classList.contains("thumb");
+    if(e.key === "ArrowLeft"){ e.preventDefault(); showPhoto(current-1, true); }
+    else if(e.key === "ArrowRight"){ e.preventDefault(); showPhoto(current+1, true); }
+    else if(e.key === "Home"){ e.preventDefault(); showPhoto(0, true); }
+    else if(e.key === "End"){ e.preventDefault(); showPhoto(total-1, true); }
+    else return;
+    if(fromThumb) thumbs[current].focus();
+  });
+  /* Swipe on the main photo (touch and mouse drag). */
+  const stage = galleryEl.querySelector(".gallery-main");
+  let swipeX = null;
+  stage.addEventListener("pointerdown", e=>{
+    if(e.target.closest(".gallery-arrow")) return;
+    swipeX = e.clientX;
+  });
+  stage.addEventListener("pointerup", e=>{
+    if(swipeX === null) return;
+    const dx = e.clientX - swipeX;
+    swipeX = null;
+    if(Math.abs(dx) > 40) showPhoto(current + (dx < 0 ? 1 : -1), true);
+  });
+  stage.addEventListener("pointercancel", ()=>{ swipeX = null; });
   demoForm(document.getElementById("visitForm"), t("visitSuccess"));
 }
 
