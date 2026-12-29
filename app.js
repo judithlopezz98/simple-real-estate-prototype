@@ -776,7 +776,7 @@ function viewArchitecture(){
 /* ---------- ROUTER ---------- */
 const NAV_MAP = { "":"", viviendas:"viviendas", vivienda:"viviendas", arquitectura:"arquitectura",
                   servicios:"servicios", estudio:"estudio", contacto:"" };
-function route(){
+function route(options = {}){
   const raw = location.hash.replace(/^#\/?/, "");
   const [path, query] = raw.split("?");
   const parts = path.split("/").filter(Boolean);
@@ -798,7 +798,10 @@ function route(){
   else if(parts[0]==="estudio"){ viewArchitecture(); scrollTo = "metodologia"; }
   else if(parts[0]==="contacto"){ viewHome(); scrollTo = "contacto"; }
   else { viewHome(); }
-  if(scrollTo){
+  if(options.preserveScroll){
+    /* Language changes rerender the same view without navigating, so the
+       router must not jump to the top or to a section anchor. */
+  } else if(scrollTo){
     requestAnimationFrame(()=>{
       const el = document.getElementById(scrollTo);
       if(el) el.scrollIntoView({behavior:"smooth"});
@@ -823,7 +826,9 @@ function applyLanguage(lang, rerender){
     tab: (document.querySelector("[data-tab][aria-selected=\"true\"]")||{}).dataset?.tab || "",
     ba: [...document.querySelectorAll("[data-ba][aria-pressed=\"true\"]")].map(b=>[b.dataset.ba, b.dataset.state]),
     thumb: (document.querySelector(".thumb[aria-pressed=\"true\"]")||{}).dataset?.src || "",
-    scroll: window.scrollY
+    scrollX: window.scrollX,
+    scrollY: window.scrollY,
+    mainHeight: main.getBoundingClientRect().height
   } : null;
   LANG = lang === "en" ? "en" : "es";
   try { localStorage.setItem("simple-bcn-lang", LANG); } catch(e) {}
@@ -839,7 +844,10 @@ function applyLanguage(lang, rerender){
   });
   menuBtn.setAttribute("aria-label", menuBtn.getAttribute("aria-expanded")==="true" ? t("menuClose") : t("menuOpen"));
   if(!rerender) return;
-  route();
+  /* Keep the old page height during the rerender so the browser cannot
+     clamp the scroll position while the translated content is inserted. */
+  main.style.minHeight = `${snapshot.mainHeight}px`;
+  route({preserveScroll:true});
   Object.entries(snapshot.values).forEach(([id,value])=>{
     const el = document.getElementById(id);
     if(el) el.value = value;
@@ -861,7 +869,22 @@ function applyLanguage(lang, rerender){
     const thumb = document.querySelector(`.thumb[data-src="${snapshot.thumb}"]`);
     if(thumb) thumb.click();
   }
-  requestAnimationFrame(()=>window.scrollTo({top:snapshot.scroll}));
+  const restoreScroll = ()=>{
+    window.scrollTo({
+      left:snapshot.scrollX,
+      top:snapshot.scrollY,
+      behavior:"instant"
+    });
+  };
+  restoreScroll();
+  main.style.minHeight = "";
+  restoreScroll();
+  /* Translated text and lazy images can settle over the next frames.
+     Reassert the exact position instantly, never with smooth scrolling. */
+  requestAnimationFrame(()=>{
+    restoreScroll();
+    requestAnimationFrame(restoreScroll);
+  });
   showToast(t("langToast"));
 }
 document.querySelectorAll(".lang-btn").forEach(btn=>{
