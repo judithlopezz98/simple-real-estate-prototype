@@ -451,8 +451,8 @@ function viewHome(){
       <div><p class="eyebrow">${t('featuredEyebrow')}</p><h2>${t('featuredTitle')}</h2></div>
       <div class="tabs" role="tablist" aria-label="${t('tabsAria')}">
         <button class="tab" role="tab" data-tab="" aria-selected="true">${t('all')} (${featured.length})</button>
-        <button class="tab" role="tab" data-tab="alquiler" aria-selected="false">${t('rent')}</button>
-        <button class="tab" role="tab" data-tab="venta" aria-selected="false">${t('sale')}</button>
+        <button class="tab" role="tab" data-tab="alquiler" aria-selected="false">${t('rent')} (${featured.filter(p=>p.op==="alquiler").length})</button>
+        <button class="tab" role="tab" data-tab="venta" aria-selected="false">${t('sale')} (${featured.filter(p=>p.op==="venta").length})</button>
       </div>
     </div>
     <div class="cards" id="featuredCards">${featured.map(cardHTML).join("")}</div>
